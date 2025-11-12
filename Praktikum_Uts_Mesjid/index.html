@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola Mesjid</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="Topbar">
+            <a href="#">Home</a> 
+            <a href="#">Admin</a>  
+            <span>Kelola Mesjid</span>
+        </div>
+
+        <h2>Form Kelola Mesjid</h2>
+
+        <form action="#" method="post">
+            <label>Nama Mesjid Yang Dikelola</label>
+            <input type="text" name="nama_mesjid" required>
+
+            <div class="row">
+                <div class="col">
+                    <label>Kecamatan</label>
+                    <select name="kecamatan">
+                        <option>Beji</option>
+                        <option>Cimanggis</option>
+                    </select>
+                </div>
+                <div class="col">
+                    <label>Kelurahan</label>
+                    <select name="kelurahan">
+                        <option>Kukusan</option>
+                        <option>Pondok Cina</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Deskripsi Fasilitas Berada Di Mesjid</label>
+            <textarea name="deskripsi_fasilitas" rows="3"></textarea>
+
+            <label>Nama Pengurus DKM</label>
+            <input type="text" name="pengurus">
+
+            <label>No HP / Telpon</label>
+            <input type="text" name="no_hp">
+
+            <label>Email</label>
+            <input type="email" name="email">
+
+            <label>Alamat Web</label>
+            <input type="url" name="web" value="http://">
+
+            <label>Alamat Lengkap</label>
+            <input type="text" name="alamat_lengkap">
+
+            <label>Latitude, Longitude</label>
+            <input type="text" name="koordinat">
+
+            <div class="button-group">
+                <button type="submit" class="btn simpan">Simpan</button>
+                <button type="button" class="btn update">Update</button>
+                <button type="button" class="btn hapus">Hapus</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
